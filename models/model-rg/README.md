@@ -1,11 +1,11 @@
 # Model RG: Valuation Engine
 
-A company-agnostic valuation engine in Excel and VBA. Every covered name gets its own copy, and no rated note is published without one. The screenshots below are from the run behind the [Tyler Technologies initiation](../../research/2026-10-27-TYL-initiation/), dated 24 October 2026.
+A company-agnostic valuation engine in Excel and VBA. Every covered name gets its own copy, and no rated note is published without one. The screenshots below are from the run behind the [Tyler Technologies initiation](../../research/2026-10-27-TYL-initiation/), first run on 24 October 2026 and re-run on 28 November 2026 on engine v5.2 with the same inputs. Every figure is unchanged.
 
 | | |
 |---|---|
-| Current version | Workbook v18, engine v5.0 (October 2026) |
-| Size | 10 sheets, about 7,500 lines of VBA across 22 modules, 394 named ranges |
+| Current version | Workbook v18, engine v5.2 (November 2026). See [upgrades](#upgrades) |
+| Size | 10 sheets, about 7,700 lines of VBA across 23 modules, 394 named ranges |
 | Inputs | One Assumptions sheet. Everything else is generated |
 | Currencies | USD or AUD |
 | Out of scope | Banks, insurers and REITs, blocked at setup |
@@ -52,12 +52,15 @@ Configurable iterations (10,000 in the TYL run) across more than 12 variables. D
 - **Scenario engine:** bull, base and bear with year-level overrides.
 - **Input audit:** flags blank or error inputs before a run, so the model doesn't silently value a phantom company.
 
-## Version history
+## Upgrades
 
-| Version | Date | Change |
+| Version | Date | What changed |
 |---|---|---|
-| v7 | April 2026 | First public version: dual-basis DCF, Monte Carlo with correlated draws, scenarios, segments, Penman reformulation |
-| v15 | September 2026 | Reverse DCF solver, so every valuation section can lead with what the price implies |
-| v16 to v18 | October 2026 | Engine v5.0: unlevered FCF as the primary basis, a wider equity bridge, IFRS 16 adjustment, terminal reinvestment cross-check, input audit |
+| v7 | Apr 2026 | First public version: dual-basis DCF, Monte Carlo with correlated draws, scenarios, segments, Penman reformulation |
+| v13 | Sep 2026 | Input audit that stops a run on blank or broken inputs; year-level scenario overrides; Monte Carlo shocks by forecast phase |
+| v15 | Sep 2026 | **Reverse DCF solver.** Four implied variables, a growth and margin frontier and a robustness check, so every valuation leads with what the price implies |
+| v15 to v16 | Oct 2026 | P&L interest at its own rate, separate from the WACC cost of debt; R&D, S&M and G&A set year by year; a fixed Monte Carlo seed, so repeat runs match |
+| v18 | Oct 2026 | Engine v5.0: unlevered FCF as the primary basis; one equity bridge (cash, debt, investments, minorities, preferred, pension) and today's diluted share count, used by every sheet; IFRS 16 adjustment; terminal reinvestment cross-check |
+| v18 | Nov 2026 | Engine v5.2: output text stays inside its own block (shrunk, wrapped, or a cell note for the longest), with column widths unchanged. New release tooling: code edits sync live into the open workbook, and an upgrade rolls out to every coverage model at once, each backed up first and checked cell by cell afterwards |
 
 The workbook itself isn't published. Earlier standalone projects that led to it are in [early work](../../early-work/).

@@ -38,7 +38,7 @@
 
 ## Valuation engine: Model RG
 
-A company-agnostic valuation engine in Excel VBA: forward DCF, a reverse DCF solver, Monte Carlo with correlated draws, scenarios and Penman reformulation. It has about 7,500 lines of code and 394 named ranges. [See how it works](models/model-rg/)
+A company-agnostic valuation engine in Excel VBA: forward DCF, a reverse DCF solver, Monte Carlo with correlated draws, scenarios and Penman reformulation. It has about 7,700 lines of code and 394 named ranges. [See how it works](models/model-rg/)
 
 <a href="models/model-rg/"><img src="models/model-rg/screenshots/reverse-dcf.png" alt="Model RG reverse DCF output"></a>
 

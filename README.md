@@ -8,17 +8,16 @@
 
 ## Published research
 
-<a href="research/2026-10-27-TYL-initiation/"><img src="assets/tyl-cover.png" width="230" align="right" alt="Tyler Technologies initiation, page 1"></a>
+<a href="research/2026-11-30-MAQ-initiation/"><img src="assets/maq-cover.png" width="230" align="right" alt="Macquarie Technology Group initiation, page 1"></a>
 
 | Date | Company | Note | Rating | 12m target |
 |---|---|---|---|---|
+| 30 Nov 2026 | Macquarie Technology Group (ASX: MAQ) | [Initiation of coverage](research/2026-11-30-MAQ-initiation/) · [PDF](research/2026-11-30-MAQ-initiation/MAQ-Initiation-2026-11-30.pdf) | Buy | A$61.00 |
 | 27 Oct 2026 | Tyler Technologies (NYSE: TYL) | [Initiation of coverage](research/2026-10-27-TYL-initiation/) · [PDF](research/2026-10-27-TYL-initiation/TYL-Initiation-2026-10-27.pdf) | Buy | US$395.74 |
 
-**Variant view, from the note:** *"Revenue growth as a result of legacy software conversion is more synergistic than what market consensus suggests. We see revenue in 2027 and 2028 growing 13% and 14.4% respectively. This represents a significant uplift from consensus estimates of 9.8% / 8.2%."*
+**MAQ, latest note:** *"Telecom and secure cloud provider turned ambitious data centre developer backed by strong debt facilities and a unique service offering."* Valued as a sum of five parts. At A$50.81 the price reads as a 7.45% cap rate on the existing data centres, against our 6.50%. Coverage note only: below the investment policy's size floor, so it cannot be held.
 
-**Since publication:** the stock passed the target on 2 November 2026. Two of the three falsifiers are now at risk after the Q3 print. Every call stays on the [track record](research/README.md), whichever way it goes.
-
-**Next:** Macquarie Technology Group (ASX: MAQ), initiation in progress.
+**TYL, since publication:** the stock passed the target on 2 November 2026. Two of the three falsifiers are now at risk after the Q3 print. Every call stays on the [track record](research/README.md), whichever way it goes.
 
 <br clear="right">
 
